@@ -1,0 +1,14 @@
+{
+  "name": "HunterX",
+  "short_name": "HunterX",
+  "description": "Renters say what they need once. Agents get their own website and requests from people in their area.",
+  "lang": "en-NG",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#060608",
+  "theme_color": "#060608",
+  "icons": [
+    { "src": "/app-icon-1024.png", "sizes": "1024x1024", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
