@@ -4,8 +4,21 @@
 
 [build.environment]
   NODE_VERSION = "22"
-  # The backend on Railway. No slash at the end.
-  VITE_API_URL = "https://hunterxbackend-production.up.railway.app"
+  # The page calls its own address, and the redirects below pass it on to Railway.
+  # Some networks cannot look up Railway addresses, so browsers must not call Railway directly.
+  VITE_API_URL = "/api"
+
+[[redirects]]
+  from = "/api/waitlist"
+  to = "https://hunterxbackend-production.up.railway.app/waitlist"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/waitlist/answers"
+  to = "https://hunterxbackend-production.up.railway.app/waitlist/answers"
+  status = 200
+  force = true
 
 [[headers]]
   for = "/*"
