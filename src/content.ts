@@ -34,9 +34,9 @@ export const CONTENT: Record<Role, {
     share: 'Looking for a place to rent? On HunterX you say what you need once, and agents with a matching place come to you. Join the waitlist:',
   },
   agent: {
-    button: 'I’m an agent, I want my website',
+    button: 'I’m an agent or realtor, I want my website',
     title: 'Get your own website',
-    text: 'Plus requests from people already looking in your area.',
+    text: 'Plus requests from people looking to rent in your area.',
     nameLabel: 'Name',
     areaLabel: 'Areas you cover',
     areaHint: 'e.g. Agbowo, Bodija, Orogun',
